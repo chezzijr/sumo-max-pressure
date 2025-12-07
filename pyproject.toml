@@ -1,0 +1,22 @@
+[project]
+name = "max-pressure"
+version = "0.1.0"
+description = "Max Pressure Traffic Signal Control for SUMO"
+requires-python = ">=3.10"
+dependencies = [
+    "traci>=1.20.0",
+    "sumolib>=1.20.0",
+]
+
+[project.optional-dependencies]
+analysis = [
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+]
+
+[project.scripts]
+max-pressure = "cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
